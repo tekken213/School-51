@@ -1,0 +1,6 @@
+{
+  "name": "Школа № 51 — Визуальная новелла",
+  "description": "Мрачная монохромная визуальная новелла в духе психологического триллера о первом дне в школе № 51 в Тюмени.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
